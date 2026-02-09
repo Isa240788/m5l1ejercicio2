@@ -1,0 +1,197 @@
+/* Reset general para eliminar estilos por defecto del navegador */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales del cuerpo de la página */
+body{
+    background: linear-gradient(to bottom, hsl(64, 79%, 79%), hsl(64, 83%, 38%));
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal de la aplicación */
+.main{
+    background: #ffffff;
+    width: 700px;
+    min-height: 450px;
+    margin: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 5px 5px #717171;
+}
+
+/* Estilos del título principal */
+h1{
+    padding: 10px;
+    font-weight: bolder;
+}
+
+/* Estilos del texto explicativo */
+p{
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Contenedor de las secciones */
+.section{
+    background: #fff;
+    border: 2px solid #ddd;
+    width: 90%;
+    min-height: 450px;
+    padding: 20px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+h2{
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+h3{
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+
+/* Contenedor del cronómetro */
+#cronometro{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Pantalla donde se muestra el tiempo */
+.pantalla{
+    background: #f4f4f4;
+    width: 100%;
+    height: 30%;
+    padding: 15px 25px;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Texto informativo */
+#info{
+    margin-bottom: 20px;
+    color: #555;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+/* Estilos del detalle/instrucción */
+.detalle{
+    margin-bottom: 25px;
+    color: #242424;
+    font-size: 0.9rem;
+    text-align: center;
+}
+/* Controles de Botones */
+.controls{
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* Estilos del botón */
+.btn{
+    width: 200px;
+    height: 50px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(15deg, #2a4354, #5681b3);
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn:hover{
+    transform: translateY(-2px) scale(1.04);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+    filter: brightness(1.1);
+}
+
+.btn:active{
+    transform: translateY(0) scale(1);
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+
+/* Estilos del texto de resultados */
+#resultado{
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 0.8rem;
+}
+/* Contenedor del grupo de casillas de verificación */
+.check-group{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Estilos de las etiquetas asociadas a las casillas de verificación */
+.check-group label{
+    margin-left: 8px;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+/* ================= HISTORIAL ================= */
+.log-area{
+    width: 100%;
+    max-height: 180px;
+    padding: 12px;
+    background: #f9fafb;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    overflow-y: auto;
+    font-size: 0.9rem;
+}
+
+/* Cada registro del historial */
+.log-area div{
+    background: #ffffff;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Texto de fecha/hora */
+.log-area small{
+    color: #777;
+    font-size: 0.75rem;
+}
+
+.mensaje-sistema{
+    text-align: center;
+    color: #666;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+

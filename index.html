@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+    <!-- Configuración del tipo de codificación de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Configuración para diseño responsive en distintos dispositivos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Enlace al archivo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Librería SweetAlert2 para mostrar alertas visuales -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Título que se muestra en la pestaña del navegador -->
+    <title>Constructores</title>
+</head>
+<body>
+
+    <!-- Contenedor principal de la aplicación -->
+    <main class="main">
+
+        <!-- Título principal -->
+        <h1>Ejercicio de Constructores 🔨</h1>
+
+        <!-- texto explicativo -->
+        <p>🔧 Crearemos un cronómetro y sumatoria</p>
+
+        <!-- Contenedor principal del cronómetro -->
+        <section class="section">
+            <!-- título cronometro -->
+            <h2>⏱️ Cronómetro</h2>
+
+            <!-- Texto explicativo -->
+            <p>Este ejercicio, mide el tiempo transcurrido desde la creación del objeto.</p>
+
+            <!-- Contenedor del cronómetro -->
+            <div id="cronometro">
+
+                <!-- Pantalla donde se muestra el tiempo transcurrido -->
+                <div id="pantalla" class="pantalla"></div>
+
+                <!-- Texto informativo sobre el funcionamiento del cronómetro -->
+                <small id="info">
+                    Tiempo transcurrido desde la creación del objeto
+                </small>
+
+            </div>
+
+            <!-- Controles del cronómetro -->
+            <div class="controls">
+                <!-- Botón que muestra el tiempo transcurrido -->
+                <button class="btn" id="btnMostrar">⏱️ Mostrar tiempo</button>
+
+                <!-- Botón que reinicia el cronómetro -->
+                <button class="btn" id="btnReiniciar">🔄 Reiniciar</button>
+            </div>
+
+            <!-- Grupo de casillas de verificación -->
+            <div class="check-group">
+                <!-- Casilla de verificación para activar/desactivar el cronómetro -->
+                <input type="checkbox" id="autoUpdateCrono">
+
+                <!-- Etiqueta asociada a la casilla de verificación -->
+                <label for="autoUpdateCrono">Actualización automática (cada 100ms)</label>
+
+            </div>
+
+            <!-- Contenedor donde se muestran los resultados -->
+            <h3>Historial del cronómetro</h3>
+            <div id="logCronometro" class="log-area"></div>
+
+
+        </section>
+
+        
+
+        <!-- Contenedor principal de la aplicación -->
+        <section class="section">
+
+            <!-- Título principal -->
+            <h2>Sumatoria 🧮</h2>
+
+            <!-- texto explicativo -->
+            <p>Calcula la sumatoria de los números del 1 hasta N, luego incrementa N.</p>
+
+            <!-- Información sobre la base inicial -->
+            <div class="pantalla">
+
+                <!-- Información sobre la base inicial -->
+                <p><strong>Base Inicial:</strong> <span id="baseInicial">?</span></p>
+                <!-- Información sobre el número actual -->
+                <p><strong>Número Actual:</strong> <span id="numeroActual">?</span></p>
+                <!-- Información sobre el total de cálculos -->
+                <p><strong>Total cálculos:</strong> <span id="totalCalculos">?</span></p>
+            </div>
+
+            <div class="controls">
+                <!-- Botón que ejecuta el cálculo de la sumatoria -->
+                <button class="btn" id="btnSumar">➕ Calcular sumatoria</button>
+
+                <button class="btn" id="btnResetearSumatoria">🔄 Nuevo número Base</button>
+            </div>
+
+            <h3>Historial</h3>
+            <!-- Contenedor donde se muestran los resultados -->
+            <div id="logSumatoria" class="log-area"></div>
+
+        </section>
+    </main>
+
+    
+
+    <!-- Enlace al archivo JavaScript principal -->
+    <script src="app.js"></script>
+
+</body>
+</html>
